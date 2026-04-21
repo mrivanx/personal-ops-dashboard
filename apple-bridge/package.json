@@ -1,0 +1,19 @@
+{
+  "name": "@personal-ops/apple-bridge",
+  "version": "1.0.0",
+  "description": "macOS bridge for Apple Calendar, Reminders, and Contacts",
+  "main": "index.js",
+  "bin": {
+    "apple-bridge": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js --port 3456"
+  },
+  "keywords": ["apple", "calendar", "reminders", "contacts", "macos"],
+  "author": "Personal Ops",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
